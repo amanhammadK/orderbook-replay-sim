@@ -5,11 +5,20 @@
   "items": {
     "type": "object",
     "properties": {
-      "id": {
+      "symbol": {
         "type": "string"
       },
-      "metadata": {
-        "type": "object"
+      "timestamp": {
+        "type": "string"
+      },
+      "price_usd": {
+        "type": "number"
+      },
+      "market_cap": {
+        "type": "integer"
+      },
+      "volume_24h": {
+        "type": "integer"
       }
     }
   }
