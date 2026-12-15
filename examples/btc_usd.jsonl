@@ -1,0 +1,15 @@
+{"timestamp": "2026-06-30T12:00:00.001Z", "symbol": "BTC-USD", "event_type": "limit", "order_id": "b1", "side": "buy", "price": "60000.00", "qty": "2.5"}
+{"timestamp": "2026-06-30T12:00:00.002Z", "symbol": "BTC-USD", "event_type": "limit", "order_id": "b2", "side": "buy", "price": "59990.00", "qty": "4.0"}
+{"timestamp": "2026-06-30T12:00:00.003Z", "symbol": "BTC-USD", "event_type": "limit", "order_id": "b3", "side": "buy", "price": "59980.00", "qty": "6.0"}
+{"timestamp": "2026-06-30T12:00:00.004Z", "symbol": "BTC-USD", "event_type": "limit", "order_id": "b4", "side": "buy", "price": "60000.00", "qty": "1.5"}
+{"timestamp": "2026-06-30T12:00:00.005Z", "symbol": "BTC-USD", "event_type": "limit", "order_id": "a1", "side": "sell", "price": "60010.00", "qty": "2.0"}
+{"timestamp": "2026-06-30T12:00:00.006Z", "symbol": "BTC-USD", "event_type": "limit", "order_id": "a2", "side": "sell", "price": "60020.00", "qty": "3.5"}
+{"timestamp": "2026-06-30T12:00:00.007Z", "symbol": "BTC-USD", "event_type": "limit", "order_id": "a3", "side": "sell", "price": "60050.00", "qty": "5.0"}
+{"timestamp": "2026-06-30T12:00:00.008Z", "symbol": "BTC-USD", "event_type": "limit", "order_id": "a4", "side": "sell", "price": "60010.00", "qty": "1.0"}
+{"timestamp": "2026-06-30T12:00:00.010Z", "symbol": "BTC-USD", "event_type": "market", "order_id": "m1", "side": "buy", "qty": "2.5"}
+{"timestamp": "2026-06-30T12:00:00.015Z", "symbol": "BTC-USD", "event_type": "ioc", "order_id": "i1", "side": "sell", "price": "60000.00", "qty": "5.0"}
+{"timestamp": "2026-06-30T12:00:00.020Z", "symbol": "BTC-USD", "event_type": "limit", "order_id": "b5", "side": "buy", "price": "60005.00", "qty": "3.0"}
+{"timestamp": "2026-06-30T12:00:00.025Z", "symbol": "BTC-USD", "event_type": "fok", "order_id": "f1", "side": "buy", "price": "60020.00", "qty": "10.0"}
+{"timestamp": "2026-06-30T12:00:00.030Z", "symbol": "BTC-USD", "event_type": "fok", "order_id": "f2", "side": "buy", "price": "60020.00", "qty": "2.0"}
+{"timestamp": "2026-06-30T12:00:00.035Z", "symbol": "BTC-USD", "event_type": "cancel", "order_id": "b2"}
+{"timestamp": "2026-06-30T12:00:00.040Z", "symbol": "BTC-USD", "event_type": "limit", "order_id": "a5", "side": "sell", "price": "60015.00", "qty": "2.5"}
